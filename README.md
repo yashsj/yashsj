@@ -105,11 +105,11 @@ My contributions:
 A conversational way to explore my experience, skills, and projects—with
 voice interaction and calendar integration.
 
-- Integrates Gemini, Deepgram, and Google Calendar.
+- Integrates Gemini, Google Cloud TTS, and Google Calendar — voice switched to keep it free.
 - Uses grounded tool calling with server-side authorization.
 - Revalidates calendar availability before executing scheduling actions.
 
-`Voice AI` · `Gemini` · `Deepgram` · `Google Calendar`
+`Voice AI` · `Gemini` · `Google Cloud TTS` · `Google Calendar`
 
 [Find the portfolio agent →](https://github.com/yashsj?tab=repositories&q=portfolio-agent)
 
